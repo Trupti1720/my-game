@@ -1,1 +1,1 @@
-# my-game
+# SLAYTHER (snake-game)
